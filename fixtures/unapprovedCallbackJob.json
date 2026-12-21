@@ -1,0 +1,11 @@
+{
+  "jobId": "JOB-DEMO-UNAPPROVED-001",
+  "approved": false,
+  "approvalStatus": "pending_review",
+  "phoneNumber": "+12025550104",
+  "assistantId": "66aa00000000000000000001",
+  "customerName": "Morgan Patel",
+  "additionalData": {
+    "reason": "should_be_rejected_unapproved"
+  }
+}

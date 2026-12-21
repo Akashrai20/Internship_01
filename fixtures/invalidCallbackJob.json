@@ -1,0 +1,6 @@
+{
+  "jobId": "JOB-DEMO-INVALID-001",
+  "approved": true,
+  "phoneNumber": "not-a-phone-number",
+  "assistantId": "invalid-id"
+}

@@ -1,0 +1,13 @@
+{
+  "jobId": "JOB-DEMO-FAILURE-001",
+  "approved": true,
+  "approvalStatus": "approved",
+  "phoneNumber": "+12025550102",
+  "assistantId": "66aa00000000000000000002",
+  "customerName": "Jordan Lee",
+  "additionalData": {
+    "order_id": "ORD-MOCK-1002",
+    "reason": "simulated_provider_failure_demo"
+  },
+  "simulateOutcome": "failure"
+}

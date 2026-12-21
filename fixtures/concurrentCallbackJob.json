@@ -1,0 +1,13 @@
+{
+  "jobId": "JOB-DEMO-CONCURRENT-001",
+  "approved": true,
+  "approvalStatus": "approved",
+  "phoneNumber": "+12025550103",
+  "assistantId": "66aa00000000000000000001",
+  "customerName": "Sam Taylor",
+  "additionalData": {
+    "order_id": "ORD-MOCK-1003",
+    "reason": "concurrent_duplicate_prevention_demo"
+  },
+  "simulateOutcome": "success"
+}

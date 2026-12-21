@@ -1,0 +1,60 @@
+{
+  "name": "Mock Vomyra Approved Callback Webhook (Local Demo)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "manual-trigger-1",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:3000/api/webhooks/callback-job",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "name": "X-Webhook-Source",
+              "value": "n8n"
+            },
+            {
+              "name": "X-Idempotency-Key",
+              "value": "n8n-demo-key-001"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"jobId\": \"JOB-N8N-DEMO-001\",\n  \"approved\": true,\n  \"approvalStatus\": \"approved\",\n  \"phoneNumber\": \"+12025550105\",\n  \"assistantId\": \"66aa00000000000000000001\",\n  \"customerName\": \"Casey Brooks\",\n  \"additionalData\": {\n    \"source\": \"n8n-local-demo\",\n    \"ticket_id\": \"TCK-MOCK-001\"\n  },\n  \"simulateOutcome\": \"success\"\n}",
+        "options": {}
+      },
+      "id": "http-request-1",
+      "name": "Send Approved Callback Job",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [520, 300]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Send Approved Callback Job",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {}
+}

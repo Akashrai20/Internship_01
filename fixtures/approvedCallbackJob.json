@@ -1,0 +1,14 @@
+{
+  "jobId": "JOB-DEMO-SUCCESS-001",
+  "approved": true,
+  "approvalStatus": "approved",
+  "phoneNumber": "+12025550101",
+  "assistantId": "66aa00000000000000000001",
+  "customerName": "Alex Rivera",
+  "additionalData": {
+    "order_id": "ORD-MOCK-1001",
+    "reason": "scheduled_callback_demo",
+    "plan": "starter"
+  },
+  "simulateOutcome": "success"
+}

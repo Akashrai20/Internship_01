@@ -1,0 +1,28 @@
+{
+  "name": "mock-vomyra-callback-webhook-system",
+  "version": "1.0.0",
+  "description": "Local mock Vomyra callback webhook system with n8n-compatible ingestion, payload validation, idempotency, concurrent duplicate prevention, and in-memory status feed.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test",
+    "demo": "node scripts/runDemos.js"
+  },
+  "keywords": [
+    "vomyra",
+    "webhook",
+    "n8n",
+    "express",
+    "idempotency",
+    "concurrency",
+    "mock-api"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
